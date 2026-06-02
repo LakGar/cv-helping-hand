@@ -1,0 +1,16 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="48" fill="#F8F7ED"/>
+  <rect x="72" y="72" width="1056" height="756" rx="40" fill="#FFFCEF"/>
+  <rect x="130" y="132" width="940" height="210" rx="34" fill="#16335E"/>
+  <circle cx="260" cy="236" r="74" fill="#FCD34D"/>
+  <rect x="196" y="454" width="810" height="250" rx="42" fill="#E4EED2"/>
+  <rect x="250" y="522" width="188" height="136" rx="28" fill="#FAFAF1"/>
+  <rect x="476" y="492" width="262" height="166" rx="34" fill="#0B4F9C"/>
+  <rect x="776" y="522" width="174" height="136" rx="28" fill="#FAFAF1"/>
+  <rect x="544" y="446" width="128" height="64" rx="20" fill="#F97316"/>
+  <path d="M268 560H420" stroke="#4F6F1F" stroke-width="18" stroke-linecap="round"/>
+  <path d="M804 560H934" stroke="#4F6F1F" stroke-width="18" stroke-linecap="round"/>
+  <path d="M550 240C604 206 658 188 714 188C770 188 826 206 882 240" stroke="#B6F542" stroke-width="16" stroke-linecap="round"/>
+  <text x="600" y="228" text-anchor="middle" fill="#FAFAF1" font-family="Inter, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="3">FAMILY SUPPORT DAY</text>
+  <text x="600" y="282" text-anchor="middle" fill="#D8E8B6" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="600" letter-spacing="2">SUPPLIES  •  FOOD  •  CARE</text>
+</svg>

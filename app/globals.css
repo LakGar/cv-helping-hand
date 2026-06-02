@@ -1,0 +1,232 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --font-sans: var(--font-inter);
+  --font-heading: var(--font-basic);
+  --font-inter: var(--font-inter);
+  --font-mono: var(--font-geist-mono);
+
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  --cv-blue: #0b4f9c;
+  --cv-orange: #f97316;
+  --cv-green: #4f6f1f;
+  --cv-light-green: #b6f542;
+  --cv-off-white: #fafaf1;
+  --cv-black: #050505;
+  --cv-muted: #6b7280;
+
+  --background: var(--cv-off-white);
+  --foreground: var(--cv-black);
+
+  --card: #fffdf6;
+  --card-foreground: var(--cv-black);
+
+  --popover: #fffdf6;
+  --popover-foreground: var(--cv-black);
+
+  --primary: var(--cv-blue);
+  --primary-foreground: var(--cv-off-white);
+
+  --secondary: #e8f0dd;
+  --secondary-foreground: var(--cv-green);
+
+  --muted: #f0f0e7;
+  --muted-foreground: var(--cv-muted);
+
+  --accent: #edf7cb;
+  --accent-foreground: var(--cv-green);
+
+  --destructive: #d9534f;
+
+  --border: color-mix(in srgb, var(--cv-black) 10%, var(--cv-off-white));
+  --input: color-mix(in srgb, var(--cv-black) 10%, var(--cv-off-white));
+  --ring: color-mix(in srgb, var(--cv-blue) 30%, white);
+
+  --chart-1: var(--cv-blue);
+  --chart-2: var(--cv-green);
+  --chart-3: var(--cv-orange);
+  --chart-4: #7c9d2b;
+  --chart-5: #16335e;
+
+  --radius: 1rem;
+
+  --sidebar: #fffdf6;
+  --sidebar-foreground: var(--cv-black);
+  --sidebar-primary: var(--cv-blue);
+  --sidebar-primary-foreground: var(--cv-off-white);
+  --sidebar-accent: #edf7cb;
+  --sidebar-accent-foreground: var(--cv-green);
+  --sidebar-border: color-mix(in srgb, var(--cv-black) 10%, var(--cv-off-white));
+  --sidebar-ring: color-mix(in srgb, var(--cv-blue) 30%, white);
+}
+
+.dark {
+  --background: #111c12;
+  --foreground: var(--cv-off-white);
+
+  --card: #122016;
+  --card-foreground: var(--cv-off-white);
+
+  --popover: #122016;
+  --popover-foreground: var(--cv-off-white);
+
+  --primary: #7db3ff;
+  --primary-foreground: #08111d;
+
+  --secondary: #23351e;
+  --secondary-foreground: var(--cv-off-white);
+
+  --muted: #1b2a1d;
+  --muted-foreground: #d2dbca;
+
+  --accent: #304720;
+  --accent-foreground: var(--cv-off-white);
+
+  --destructive: #f27a74;
+
+  --border: rgb(255 255 255 / 10%);
+  --input: rgb(255 255 255 / 12%);
+  --ring: rgb(125 179 255 / 35%);
+
+  --chart-1: #7db3ff;
+  --chart-2: #9fd85c;
+  --chart-3: #ff9a57;
+  --chart-4: #d1e1a9;
+  --chart-5: #f3f5dd;
+
+  --sidebar: #122016;
+  --sidebar-foreground: var(--cv-off-white);
+  --sidebar-primary: #7db3ff;
+  --sidebar-primary-foreground: #08111d;
+  --sidebar-accent: #23351e;
+  --sidebar-accent-foreground: var(--cv-off-white);
+  --sidebar-border: rgb(255 255 255 / 10%);
+  --sidebar-ring: rgb(125 179 255 / 35%);
+}
+
+@layer utilities {
+  .bg-contour-lime {
+    background-image:
+      repeating-radial-gradient(
+        circle at 110% 10%,
+        rgb(182 245 66 / 0.16) 0,
+        rgb(182 245 66 / 0.16) 1px,
+        transparent 1px,
+        transparent 24px
+      ),
+      repeating-radial-gradient(
+        circle at 0% 100%,
+        rgb(182 245 66 / 0.14) 0,
+        rgb(182 245 66 / 0.14) 1px,
+        transparent 1px,
+        transparent 28px
+      );
+  }
+
+  .bg-contour-blue {
+    background-image:
+      repeating-radial-gradient(
+        circle at 0% 0%,
+        rgb(11 79 156 / 0.18) 0,
+        rgb(11 79 156 / 0.18) 1px,
+        transparent 1px,
+        transparent 22px
+      ),
+      repeating-radial-gradient(
+        circle at 100% 100%,
+        rgb(11 79 156 / 0.14) 0,
+        rgb(11 79 156 / 0.14) 1px,
+        transparent 1px,
+        transparent 26px
+      );
+  }
+
+  .page-shell {
+    @apply mx-auto w-[min(1180px,calc(100%-1.5rem))];
+  }
+
+  .section-space {
+    @apply scroll-mt-28 py-18 md:scroll-mt-32 md:py-24 lg:py-28;
+  }
+
+  .shadow-soft {
+    box-shadow:
+      0 14px 30px rgb(5 5 5 / 0.08),
+      0 2px 10px rgb(5 5 5 / 0.04);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    @apply scroll-smooth font-sans;
+  }
+
+  body {
+    @apply min-h-screen bg-background text-foreground;
+    background-image:
+      radial-gradient(circle at top left, rgb(182 245 66 / 0.05), transparent 20rem),
+      radial-gradient(circle at 100% 10%, rgb(11 79 156 / 0.04), transparent 18rem);
+  }
+
+  ::selection {
+    background: rgb(11 79 156 / 18%);
+  }
+}

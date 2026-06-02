@@ -1,0 +1,20 @@
+<svg width="1200" height="1100" viewBox="0 0 1200 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1100" rx="56" fill="#F6F7EC"/>
+  <rect x="74" y="74" width="1052" height="952" rx="44" fill="url(#paint0_linear_4_1)"/>
+  <circle cx="864" cy="238" r="112" fill="#FCD34D"/>
+  <path d="M132 688C280 566 446 506 630 506C790 506 930 552 1068 646L1068 870L132 870L132 688Z" fill="#4F6F1F"/>
+  <path d="M132 760C288 692 452 660 624 660C782 660 928 690 1068 756L1068 870L132 870L132 760Z" fill="#0B4F9C"/>
+  <circle cx="420" cy="344" r="116" fill="#F3C9A1"/>
+  <circle cx="594" cy="384" r="116" fill="#EAB286"/>
+  <path d="M334 534C406 474 482 444 560 444C638 444 714 474 792 534" stroke="#F97316" stroke-width="22" stroke-linecap="round"/>
+  <path d="M268 610C352 560 438 536 524 536C608 536 698 560 792 610" stroke="#0B4F9C" stroke-width="34" stroke-linecap="round"/>
+  <rect x="202" y="170" width="380" height="132" rx="28" fill="#FAFAF1" fill-opacity="0.9"/>
+  <text x="392" y="244" text-anchor="middle" fill="#16335E" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="2">SUPPORTING</text>
+  <text x="392" y="290" text-anchor="middle" fill="#4F6F1F" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="600" letter-spacing="2">OUR COMMUNITY</text>
+  <defs>
+    <linearGradient id="paint0_linear_4_1" x1="120" y1="120" x2="1080" y2="1026" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFCEF"/>
+      <stop offset="1" stop-color="#E4EED2"/>
+    </linearGradient>
+  </defs>
+</svg>
